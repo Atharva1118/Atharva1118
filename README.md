@@ -115,41 +115,10 @@ I enjoy building practical applications, strengthening my computer science funda
 
 ---
 
-## 📊 GitHub Analytics
 
-<div align="center">
 
-<a href="https://github.com/Atharva1118">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Atharva1118&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/Atharva1118">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharva1118&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-</a>
 
-<br/>
 
-<a href="https://github.com/Atharva1118">
-  <img width="65%" src="https://streak-stats.demolab.com?user=Atharva1118&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</a>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Atharva1118&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-
-</div>
-
-## 🏙️ 3D Contribution Skyline
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Atharva1118/Atharva1118/main/profile-3d-contrib/profile-green-animate.svg#gh-dark-mode-only" width="100%" alt="3D GitHub contribution chart - dark mode" />
-<img src="https://raw.githubusercontent.com/Atharva1118/Atharva1118/main/profile-3d-contrib/profile-green.svg#gh-light-mode-only" width="100%" alt="3D GitHub contribution chart - light mode" />
-
-</div>
 
 ## 🐍 Contribution Snake
 
