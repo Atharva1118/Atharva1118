@@ -5,15 +5,16 @@
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Java+Developer;Problem+Solver;Coding+Club+Mentor;Exploring+Backend+Development;Building+Practical+Applications" alt="Typing introduction" />
 </a>
+
 <p align="center">
   <a href="https://github.com/Atharva1118">
-    <img src="https://komarev.com/ghpvc/?username=Atharva1118&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=Atharva1118&amp;style=for-the-badge&amp;color=2563EB&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
   </a>
   <a href="https://github.com/Atharva1118?tab=followers">
-    <img src="https://img.shields.io/github/followers/Atharva1118?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=white&color=181717" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/Atharva1118?style=for-the-badge" alt="GitHub Followers"/>
   </a>
   <a href="https://github.com/Atharva1118?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Atharva1118?affiliations=OWNER%2CCOLLABORATOR&label=TOTAL%20STARS&style=for-the-badge&logo=github&logoColor=white&color=E3B341" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/Atharva1118?style=for-the-badge" alt="GitHub Stars"/>
   </a>
 </p>
 </div>
