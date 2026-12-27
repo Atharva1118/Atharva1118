@@ -7,15 +7,11 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/Atharva1118">
-    <img src="https://komarev.com/ghpvc/?username=Atharva1118&amp;style=for-the-badge&amp;color=2563EB&amp;label=PROFILE+VIEWS" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/Atharva1118?tab=followers">
-    <img src="https://img.shields.io/github/followers/Atharva1118?style=for-the-badge" alt="GitHub Followers"/>
-  </a>
-  <a href="https://github.com/Atharva1118?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Atharva1118?style=for-the-badge" alt="GitHub Stars"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Atharva1118&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile Views" />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=Atharva1118&hide_title=true&hide_rank=true&show_icons=true&include_all_commits=false&count_private=false&theme=transparent&hide=issues,contribs" alt="GitHub Stats" />
+
+  <img src="https://img.shields.io/github/followers/Atharva1118?style=for-the-badge" alt="GitHub Followers" />
 </p>
 </div>
 
